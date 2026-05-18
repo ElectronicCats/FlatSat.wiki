@@ -10,22 +10,16 @@
   * [**Downloadable resources**](https://github.com/ElectronicCats/FlatSat/wiki#downloadable-resources)
 
 ***
-<!---
-# [**Understanding Minino**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino)
-  * [**Minino Overview**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino-overview)
-    * [Turning ON Minino](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#turning-on-minino)
-  * [**ESP32-C6**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#esp32-c6) 
-  * [**GPS**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gps)
-  * [**Minino Console**](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino-console)
-    * [Wi-Fi](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#wi-fi-1)
-    * [SPAM](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#spam)
-    * [Minino information](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#minino)
-    * [GPIO](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#gpio)
-    * [Drone ID](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#drone-id)
-    * [Modbus TCP](https://github.com/ElectronicCats/Minino/wiki/1.-Understanding-Minino#modbus-tcp)
+
+# [**Understanding FlatSat**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat)
+  * [**Minino Overview**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#flatsat-overview)
+  * [**RP2040**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#rp2040) 
+  * [**SX1262**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#sx1262)
+  * [**BME280**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#bme280)
+  * [**LIS2DH12**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#lis2dh12)
   
 ***
---->
+
 # [**How to update FlatSat**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat) 
  * [**Bootloader Mode**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat#bootloader-mode)
    
