@@ -26,7 +26,7 @@
   
 ***
 --->
-# [**How to update FlatSat**](https://github.com/ElectronicCats/Minino/wiki/2.-How-to-update-Minino) 
+# [**How to update FlatSat**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat) 
  * [**Bootloader Mode**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat#bootloader-mode)
    
 ***
