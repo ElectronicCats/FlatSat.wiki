@@ -12,7 +12,7 @@
 ***
 
 # [**Understanding FlatSat**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat)
-  * [**Minino Overview**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#flatsat-overview)
+  * [**FlatSat Overview**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#flatsat-overview)
   * [**RP2040**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#rp2040) 
   * [**SX1262**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#sx1262)
   * [**BME280**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#bme280)
