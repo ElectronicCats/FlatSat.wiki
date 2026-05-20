@@ -12,19 +12,13 @@
 
 ## Fatures
 
-FlatSat is designed as a satellite hardware simulator for educational and security research purposes.
+FlatSat is an outstanding satellite hardware simulator designed for educational and security research. Additionally, FlatSat is engineered as the physical hardware companion to the **PwnSat course** framework, allowing you to bridge the gap between theoretical space-system concepts and hands-on hardware interaction.
 
-* **PwnSat Course Integration:** Engineered as the physical hardware companion to the PwnSat course framework, allowing users to bridge the gap between theoretical space-system concepts and hands-on hardware interaction.
-* **Satellite Firmware Emulation:** Preloaded with vulnerable firmware environments that mimic real-world spacecraft systems, offering a secure playground to analyze binary exploitation and reverse engineering vectors.
-* **Mission-Driven CTF Environment:** Acts as a deployable spacecraft node for space-themed Capture The Flag (CTF) challenges, letting you practice live orbital operation scenarios and payload injection.
-* **Custom Payload Prototyping:** Features an accessible hardware array where developers can write, deploy, and benchmark their own telemetry collection, flight logic, and radio communication modules.
+FlatSat features utilize the RP2040 and LoRa communication modules' capabilities for space-themed security testing to identify and address vulnerabilities, especially on spacecraft nodes and live orbital operation scenarios. Additionally, you can use its accessible hardware array, including I2C, UART, and digital pins, to write, deploy, and benchmark your own telemetry collection, flight logic, or external modules.
 
-### Safe RF Exploration
+FlatSat has a preloaded vulnerable firmware that includes features that mimic real-world spacecraft systems, offering a secure playground to analyze binary exploitation and reverse engineering vectors. However, you can build your own custom firmware or payload injection routines directly on the board.
 
-FlatSat uses **ISM (Industrial, Scientific, and Medical)** band frequencies for all RF communication, typically **433 MHz** or **915 MHz**, depending on your region. 
-
->[!WARNING]
->FlatSat **does not** use sensitive or restricted space communication bands such as **X-band**, **Ka-band**, or **S-band**. This ensures it does not interfere with production space systems or critical ground infrastructure while you gain skills in RF signal analysis and protocol fuzzing.
+Compatible with **ISM band frequencies** (typically 433 MHz or 915 MHz, depending on your region), reading and fuzzing the RF signal data is safer than ever. FlatSat completely avoids restricted space communication bands like **X-band**, **Ka-band**, or **S-band**, ensuring you can practice protocol analysis without interfering with production space systems or critical ground infrastructure.
 
 ## Technical Specifications
 
