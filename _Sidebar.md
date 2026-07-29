@@ -4,7 +4,7 @@
 
 ***
 
-# [**FlatSat**](https://github.com/ElectronicCats/Minino/wiki)
+# [**FlatSat**](https://github.com/ElectronicCats/FlatSat/wiki)
   * [**Features**](https://github.com/ElectronicCats/FlatSat/wiki#fatures) 
   * [**Technical Specifications**](https://github.com/ElectronicCats/FlatSat/wiki#technical-specifications)
   * [**Downloadable resources**](https://github.com/ElectronicCats/FlatSat/wiki#downloadable-resources)
