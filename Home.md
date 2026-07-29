@@ -1,8 +1,8 @@
 # FlatSat
 
 <p align=center>
- <img width=70% src="https://github.com/user-attachments/assets/c0883c17-046c-4819-b3c2-2ec70a0c5052" />
- <img width=70% src="https://github.com/user-attachments/assets/b0d02a22-de6a-4608-b9fd-89cbee803495" />
+ <img width=60% src="https://github.com/user-attachments/assets/c0883c17-046c-4819-b3c2-2ec70a0c5052" />
+ <img width=60% src="https://github.com/user-attachments/assets/b0d02a22-de6a-4608-b9fd-89cbee803495" />
 </p>
 <p align=center>
 <a href="https://electroniccats.com/store/flatsat1/">
@@ -14,11 +14,17 @@
 
 FlatSat is an outstanding satellite hardware simulator designed for educational and security research. Additionally, FlatSat is engineered as the physical hardware companion to the **PwnSat course** framework, allowing you to bridge the gap between theoretical space-system concepts and hands-on hardware interaction.
 
+Developed as a community-driven project for satellite cybersecurity training, firmware prototyping, and aerospace CTFs (Capture The Flag), FlatSat provides a hands-on, un-sanitized environment for discovering, exploiting, and mitigating vulnerabilities in space systems.
+
 FlatSat features utilize the RP2040 and LoRa communication modules' capabilities for space-themed security testing to identify and address vulnerabilities, especially on spacecraft nodes and live orbital operation scenarios. Additionally, you can use its accessible hardware array, including I2C, UART, and digital pins, to write, deploy, and benchmark your own telemetry collection, flight logic, or external modules.
 
 FlatSat has a preloaded vulnerable firmware that includes features that mimic real-world spacecraft systems, offering a secure playground to analyze binary exploitation and reverse engineering vectors. However, you can build your own custom firmware or payload injection routines directly on the board.
 
 Compatible with **ISM band frequencies** (typically 433 MHz or 915 MHz, depending on your region), reading and fuzzing the RF signal data is safer than ever. FlatSat completely avoids restricted space communication bands like **X-band**, **Ka-band**, or **S-band**, ensuring you can practice protocol analysis without interfering with production space systems or critical ground infrastructure.
+
+> [!WARNING]
+> **RF Compliance & Safety Notice**
+> FlatSat operates within standard license-free ISM bands (433 MHz / 915 MHz). Users must strictly adhere to local amateur radio and telecommunications regulations regarding transmission power, duty cycles, and frequency allocation.
 
 ## Technical Specifications
 
@@ -101,3 +107,10 @@ Compatible with **ISM band frequencies** (typically 433 MHz or 915 MHz, dependin
     </tr>
   </thead>
 </table>
+
+
+## Reference Link
+
+* **Main Repository:** [Pwnsat/FlatSat](https://github.com/Pwnsat/FlatSat)
+* **Firmware Core:** [Pwnsat/FlatSat_Firmware](https://github.com/Pwnsat/FlatSat_Firmware)
+* **Latest Stable Release:** [FlatSat Firmware v1.0.0](https://github.com/Pwnsat/FlatSat_Firmware/releases/tag/v1.0.0)
