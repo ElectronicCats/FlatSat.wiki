@@ -23,6 +23,8 @@
 
 # [**How to update FlatSat**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat) 
  * [**Bootloader Mode**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat#bootloader-mode)
+ * [**Method 1: Flashing Pre-Compiled Firmware**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat#method-1-flashing-pre-compiled-firmware)
+ * [**Method 2: Compile and Flash via Arduino IDE**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat#method-2-compile-and-flash-via-arduino-ide)
    
 ***
 <!---
