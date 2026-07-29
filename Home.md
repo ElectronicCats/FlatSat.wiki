@@ -109,7 +109,7 @@ Compatible with **ISM band frequencies** (typically 433 MHz or 915 MHz, dependin
 </table>
 
 
-## Reference Link
+## Reference Links
 
 * **Main Repository:** [Pwnsat/FlatSat](https://github.com/Pwnsat/FlatSat)
 * **Firmware Core:** [Pwnsat/FlatSat_Firmware](https://github.com/Pwnsat/FlatSat_Firmware)
