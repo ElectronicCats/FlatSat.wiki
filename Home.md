@@ -10,7 +10,7 @@
  </a>
 </p>
 
-## Fatures
+## Features
 
 FlatSat is an outstanding satellite hardware simulator designed for educational and security research. Additionally, FlatSat is engineered as the physical hardware companion to the **PwnSat course** framework, allowing you to bridge the gap between theoretical space-system concepts and hands-on hardware interaction.
 
@@ -26,6 +26,16 @@ Compatible with **ISM band frequencies** (typically 433 MHz or 915 MHz, dependin
 > **RF Compliance & Safety Notice**
 > FlatSat operates within standard license-free ISM bands (433 MHz / 915 MHz). Users must strictly adhere to local amateur radio and telecommunications regulations regarding transmission power, duty cycles, and frequency allocation.
 
+## What can I do with my FlatSat?
+
+- **Hands-on Learning:** Use Flatsat as the hardware companion to the PwnSat course, with structured lessons on binary exploitation, secure communication, reverse engineering, and space protocols.
+
+- **Hack Real Vulnerabilities:** Explore and exploit firmware designed to simulate real-world satellite systems and vulnerabilities. It’s a safe playground for learning and discovery.
+
+- **Join the Mission CTF:** Participate in space-themed capture-the-flag challenges that simulate real satellite operation scenarios.
+
+- **Prototype Your Payloads:** Use the onboard components to develop and test your own payload logic, radio communication, or telemetry systems before launching bigger projects.
+
 ## Technical Specifications
 
 >[!IMPORTANT]
@@ -33,68 +43,76 @@ Compatible with **ISM band frequencies** (typically 433 MHz or 915 MHz, dependin
 
 <table><thead>
   <tr>
-    <th colspan="4">Board</th>
+    <th colspan="3">Board</th>
   </tr></thead>
 <tbody>
   <tr>
     <td>Name</td>
-    <td colspan="3">FlatSat</td>
+    <td colspan="2">FlatSat</td>
   </tr>
   <tr>
-    <td colspan="4"><b>Microcontroller</b></td>
+    <td colspan="3"><b>Microcontroller</b></td>
   </tr>
   <tr>
-    <td colspan="4"><a href="https://pip-assets.raspberrypi.com/categories/814-rp2040/documents/RP-008371-DS-1-rp2040-datasheet.pdf?disposition=inline">RP2040 (Dual-core ARM Cortex M0+)</td>
+    <td colspan="3"><a href="https://pip-assets.raspberrypi.com/categories/814-rp2040/documents/RP-008371-DS-1-rp2040-datasheet.pdf?disposition=inline">RP2040 (Dual-core ARM Cortex M0+)</td>
   </tr>
   <tr>
-    <td colspan="4"><b>RF Communication (C&DH)</b></td>
+    <td colspan="3"><b>RF Communication (C&DH)</b></td>
   </tr>
   <tr>
-    <td colspan="4">2x <a href="https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/RQ000008nKCH/hp2iKwMDKWl34g1D3LBf_zC7TGBRIo2ff5LMnS8r19s">SX1262 LoRa Transceivers</td>
+    <td colspan="1">2x <a href="https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/RQ000008nKCH/hp2iKwMDKWl34g1D3LBf_zC7TGBRIo2ff5LMnS8r19s">SX1262 LoRa Transceivers</td>
+    <td colspan="2">SPI0/ NSS Pin 17 (Uplink/Radio 0) & 7 NSS Pin 5 (Downlik/Radio 1) </td>
   </tr>
   <tr>
-    <td colspan="4"><b>Sensors (Telemetry & Position)</b></td>
+    <td colspan="3"><b>Sensors & Components</b></td>
   </tr>
   <tr>
-    <td>Environment</td>
-    <td colspan="3"><a href="https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf">BME280 (Pressure, Humidity, Temp)</td>
+    <td colspan="1">Environment</td>
+    <td colspan="1"><a href="https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf">BME280 (Pressure, Humidity, Temp)</td>
+    <td colspan="1">I2C (SDA 20, SCL 21)</td>
   </tr>
   <tr>
-    <td>Accelerometer</td>
-    <td colspan="3"><a href="https://www.st.com/en/mems-and-sensors/lis2dh12.html">LIS2DH12</td>
+    <td colspan="1">IMU</td>
+    <td colspan="1"><a href="https://www.st.com/en/mems-and-sensors/lis2dh12.html">LIS2DH12</td>
+    <td colspan="1">I2C (SDA 20, SCL 21)</td>
+  </tr>
+   <tr>
+    <td colspan="1">Status</td>
+    <td colspan="1">WS2812B NeoPixel</td>
+    <td colspan="1">GPIO 15</td>
   </tr>
   <tr>
-    <td colspan="4"><b>Communication</b></td>
+    <td colspan="3"><b>Communication</b></td>
   </tr>
   <tr>
-    <td>UART</td>
-    <td colspan="3">Yes</td>
+    <td colspan="1">UART</td>
+    <td colspan="2">Yes (Exposed pins)</td>
   </tr>
   <tr>
-    <td>I2C</td>
-    <td colspan="3">Yes</td>
+    <td colspan="1">I2C</td>
+    <td colspan="2">Yes (Exposed pins)</td>
   </tr>
   <tr>
-    <td>SWD</td>
-    <td colspan="3">Yes</td>
+    <td colspan="1">SWD</td>
+    <td colspan="2">Yes (Exposed pins)</td>
   </tr>
   <tr>
-    <td colspan="4"><b>Power & Logic</b></td>
+    <td colspan="3"><b>Power & Logic</b></td>
   </tr>
   <tr>
-    <td>I/O Voltage</td>
-    <td colspan="3">3.3V</td>
+    <td colspan="1">I/O Voltage</td>
+    <td colspan="2">3.3V</td>
   </tr>
   <tr>
-    <td colspan="4"><b>Dimensions</b></td>
+    <td colspan="3"><b>Dimensions</b></td>
   </tr>
   <tr>
-    <td>Width</td>
-    <td colspan="3">41 mm</td>
+    <td colspan="1">Width</td>
+    <td colspan="2">41 mm</td>
   </tr>
   <tr>
-    <td>Length</td>
-    <td colspan="3">78 mm</td>
+    <td colspan="1">Length</td>
+    <td colspan="2">78 mm</td>
   </tr>
 </tbody></table>
 
@@ -111,6 +129,5 @@ Compatible with **ISM band frequencies** (typically 433 MHz or 915 MHz, dependin
 
 ## Reference Links
 
-* **Main Repository:** [Pwnsat/FlatSat](https://github.com/Pwnsat/FlatSat)
-* **Firmware Core:** [Pwnsat/FlatSat_Firmware](https://github.com/Pwnsat/FlatSat_Firmware)
-* **Latest Stable Release:** [FlatSat Firmware v1.0.0](https://github.com/Pwnsat/FlatSat_Firmware/releases/tag/v1.0.0)
+* **Sibling Repository:** [Pwnsat/FlatSat](https://github.com/Pwnsat/FlatSat)
+* **Firmware Core:** [ElectronicCats/FlatSat_Firmware](https://github.com/ElectronicCats/flatsat-ground-station)
