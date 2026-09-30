@@ -17,11 +17,11 @@
   * [**FlatSat and its different modules**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#flatsat-and-its-different-modules)
     * [RP2040](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#rp2040) 
     * [SX1262](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#sx1262)
-  * [On-board sensors](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#on-board-sensors) 
+  * [**On-board sensors**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#on-board-sensors) 
     * [BME280](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#bme280)
     * [LIS2DH12](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#lis2dh12)
-  * [Exposed Interfaces](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#exposed-interfaces)
-  * [Indicators and Controls](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#indicators-and-controls) 
+  * [**Exposed Interfaces**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#exposed-interfaces)
+  * [**Indicators and Controls**](https://github.com/ElectronicCats/FlatSat/wiki/1.-Understanding-FlatSat#indicators-and-controls) 
   
 ***
 
