@@ -5,7 +5,7 @@
 ***
 
 # [**FlatSat**](https://github.com/ElectronicCats/FlatSat/wiki)
-  * [**Features**](https://github.com/ElectronicCats/FlatSat/wiki#fatures) 
+  * [**Features**](https://github.com/ElectronicCats/FlatSat/wiki#features) 
   * [**Technical Specifications**](https://github.com/ElectronicCats/FlatSat/wiki#technical-specifications)
   * [**Downloadable resources**](https://github.com/ElectronicCats/FlatSat/wiki#downloadable-resources)
   * [**Reference Links**](https://github.com/ElectronicCats/FlatSat/wiki#reference-links)
@@ -24,9 +24,8 @@
 
 # [**How to update FlatSat**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat) 
  * [**Bootloader Mode**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat#bootloader-mode)
- * [**Method 1: Flashing Pre-Compiled Firmware**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat#method-1-flashing-pre-compiled-firmware)
- * [**Method 2: Compile and Flash via Arduino IDE**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat#method-2-compile-and-flash-via-arduino-ide)
-   
+ * [**Flashing Pre-Compiled Firmware**](https://github.com/ElectronicCats/FlatSat/wiki/2.-How-to-update-FlatSat#flashing-pre-compiled-firmware)
+
 ***
 
 # [**First time using FlatSat**](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat)
