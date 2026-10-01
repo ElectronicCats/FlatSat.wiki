@@ -31,10 +31,6 @@
 
 ***
 
-# [**First time using FlatSat**](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat)
-  * [**Local Hardware Verification**](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat#local-hardware-verification)
-  * [**RF Telemetry Interception & Verification**](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat#rf-telemetry-interception--verification)
-    * [Hardware & Software Setup](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat#hardware--software-setup)
-    * [Spectrum Enumeration and Discovery](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat#spectrum-enumeration-and-discovery)
-    * [Frequency Identification (Raw Data Analysis)](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat#frequency-identification-raw-data-analysis)
-    * [Fine-Tuning & Verification with SDR++](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat#fine-tuning--verification-with-sdr)
+# [**FlatSat Ground Station**](https://github.com/ElectronicCats/FlatSat/wiki/3.-FlatSat-Ground-Station)
+ 
+# [FlatSat CLI](https://github.com/ElectronicCats/FlatSat/wiki/4.-FlatSat-CLI)
