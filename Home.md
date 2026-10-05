@@ -61,7 +61,7 @@ Compatible with **ISM band frequencies** (typically 433 MHz or 915 MHz, dependin
   </tr>
   <tr>
     <td colspan="1">2x <a href="https://semtech.my.salesforce.com/sfc/p/#E0000000JelG/a/RQ000008nKCH/hp2iKwMDKWl34g1D3LBf_zC7TGBRIo2ff5LMnS8r19s">SX1262 LoRa Transceivers</td>
-    <td colspan="2">SPI0, NSS pin 17 for Radio 0 (Uplink) & NSS pin 5  for Radio1 (Downlink)</td>
+    <td colspan="2">SPI0/ NSS Pin 17 (Uplink/Radio 0) & 7 NSS Pin 5 (Downlik/Radio 1) </td>
   </tr>
   <tr>
     <td colspan="3"><b>Sensors & Components</b></td>
