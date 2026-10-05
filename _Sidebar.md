@@ -55,5 +55,3 @@
 ---
 
 # [**FAQs**](https://github.com/ElectronicCats/FlatSat/wiki/FAQs)
-
----
