@@ -52,6 +52,4 @@
 
 # [**FlatSat and TinyGS**](https://github.com/ElectronicCats/FlatSat/wiki/6.-FlatSat-and-TinyGS)
 
----
-
 # [**FAQs**](https://github.com/ElectronicCats/FlatSat/wiki/FAQs)
