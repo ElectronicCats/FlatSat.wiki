@@ -30,8 +30,9 @@
 ---
 
 # [**First time using FlatSat**](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat)
- * [**Local hardware verification**](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat#local-hardware-verification)
- * [**Listening to the telemetry downlink**](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat#listening-to-the-telemetry-downlink)
+ * [**Using the FlatSat Ground Station web app**](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat#local-hardware-verification-with-flatsat-groudnstation)
+ * [**Using FlatSat Ground Station CLI**](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat#using-flatsat-ground-station-cli)
+   * [Listening to the telemetry downlink](https://github.com/ElectronicCats/FlatSat/wiki/3.-First-time-using-FlatSat#listening-to-the-telemetry-downlink)
 
 ---
 
