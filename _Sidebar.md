@@ -47,7 +47,7 @@
    * [Available Commands](https://github.com/ElectronicCats/FlatSat/wiki/5.-FlatSat-CLI#flatsat-cli-usage)
      * [Checking the connected devices](https://github.com/ElectronicCats/FlatSat/wiki/5.-FlatSat-CLI#checking-the-connected-devices)
      * [Configuration commands](https://github.com/ElectronicCats/FlatSat/wiki/5.-FlatSat-CLI#configuration-commands)
-     * [Utility commands](https://github.com/ElectronicCats/FlatSat/wiki/5.-FlatSat-CLI/_edit#utility-commands)
+     * [Utility commands](https://github.com/ElectronicCats/FlatSat/wiki/5.-FlatSat-CLI/t#utility-commands)
 
 ---
 
