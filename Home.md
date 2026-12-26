@@ -20,11 +20,11 @@ FlatSat features utilize the RP2040 and LoRa communication modules' capabilities
 
 FlatSat has a preloaded vulnerable firmware that includes features that mimic real-world spacecraft systems, offering a secure playground to analyze binary exploitation and reverse engineering vectors. However, you can build your own custom firmware or payload injection routines directly on the board.
 
-Compatible with **ISM band frequencies** (typically 433 MHz or 915 MHz, depending on your region), reading and fuzzing the RF signal data is safer than ever. FlatSat completely avoids restricted space communication bands like **X-band**, **Ka-band**, or **S-band**, ensuring you can practice protocol analysis without interfering with production space systems or critical ground infrastructure.
+By default FlatSat works around **916-918 MHz**, inside the 902-928 MHz ISM band used in the United States and other countries of the Americas. It does not use **X-band**, **Ka-band**, or **S-band**.
 
 > [!WARNING]
 > **RF Compliance & Safety Notice**
-> FlatSat operates within standard license-free ISM bands (433 MHz / 915 MHz). Users must strictly adhere to local amateur radio and telecommunications regulations regarding transmission power, duty cycles, and frequency allocation.
+> FlatSat is a real radio transmitter, and its default band is not available for unlicensed use in every country. Check your local rules on frequency, power, and duty cycle before you power it on. If your country does not allow these frequencies, use it only inside a shielded enclosure.
 
 ## What can I do with my FlatSat?
 

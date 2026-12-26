@@ -6,7 +6,7 @@ From the USB-C port of your computer, with a data-capable cable. The board has n
 
 ## What can I do with FlatSat?
 
-- Follow the [PwnSat](https://pwnsat.org/) course with a real satellite link.
+- Follow the [PwnSat](https://pwnsat.io/) course with a real satellite link.
 - Run the training lab with three security levels, from cleartext radio to AES-128-CTR.
 - Capture, decode, modify, and replay CCSDS space packets. See [FlatSat Ground Station Usage](5.-FlatSat-CLI#sniff).
 - Configure both LoRa radios and read the onboard sensors. See [`config`](https://github.com/ElectronicCats/FlatSat/wiki/5.-FlatSat-CLI#command-config) and [`sensors`](https://github.com/ElectronicCats/FlatSat/wiki/5.-FlatSat-CLI#command-sensors).
